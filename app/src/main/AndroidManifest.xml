@@ -12,6 +12,18 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Android_Studio_Technical_Vocabulary">
         <activity
+            android:name=".Center"
+            android:exported="false" />
+        <activity
+            android:name=".ConexionHelper"
+            android:exported="false" />
+        <activity
+            android:name=".C"
+            android:exported="false" />
+        <activity
+            android:name=".c"
+            android:exported="false" />
+        <activity
             android:name=".Bars"
             android:exported="false" />
         <activity
